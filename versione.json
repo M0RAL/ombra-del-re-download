@@ -1,0 +1,14 @@
+{
+ "versione": "0.31.1",
+ "dim": 759821464,
+ "sha": "e16928cd9f070d5f6d599d325acc1e09cc39ef39266202fa24a30f08a77fda99",
+ "pacchetti": {
+  "0.31.0": [
+   {
+    "url": "https://raw.githubusercontent.com/M0RAL/ombra-del-re-download/main/pacchetti/0.31.1/da_0.31.0_00.bin",
+    "dim": 170522,
+    "sha": "1991e71cb89082af5e0889bf1744e29a1f50eeaf3b6f500f10c6c82b56162310"
+   }
+  ]
+ }
+}
