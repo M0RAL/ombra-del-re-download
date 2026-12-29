@@ -1,98 +1,105 @@
 {
- "versione": "0.36.3",
- "dim": 781632128,
- "sha": "40e0a0e98239ee5d6af1610bf2819a45575b6da8cfbfa7be4596110c731b9a94",
+ "versione": "0.36.4",
+ "dim": 781632752,
+ "sha": "978a83bc2d16b511c4f687302562e3e9696aadf4b24466acacc02cfad2a9fc31",
  "pacchetti": {
   "0.34.0": [
    {
-    "url": "https://raw.githubusercontent.com/M0RAL/ombra-del-re-download/main/pacchetti/0.36.3/da_0.34.0_00.bin",
-    "dim": 5860971,
-    "sha": "70472fd7cd8ffcada0306f4f65f6cbb2933b9242b9e0ad9583b032ecee0ce3c8"
+    "url": "https://raw.githubusercontent.com/M0RAL/ombra-del-re-download/main/pacchetti/0.36.4/da_0.34.0_00.bin",
+    "dim": 5888414,
+    "sha": "73dc58948baddcc6f9c0242b5ffe94ba9935e770db364f800fe1d82d2e865804"
    }
   ],
   "0.35.0": [
    {
-    "url": "https://raw.githubusercontent.com/M0RAL/ombra-del-re-download/main/pacchetti/0.36.3/da_0.35.0_00.bin",
-    "dim": 5844027,
-    "sha": "28756e4449b3a603cfb97900b5cb015f54eed51a920a01d9518fcbac8933331e"
+    "url": "https://raw.githubusercontent.com/M0RAL/ombra-del-re-download/main/pacchetti/0.36.4/da_0.35.0_00.bin",
+    "dim": 5871486,
+    "sha": "5befbb815729f533624e36bce457d64a020aeed03d19da7d8c383df741d8e6c0"
    }
   ],
   "0.36.0": [
    {
-    "url": "https://raw.githubusercontent.com/M0RAL/ombra-del-re-download/main/pacchetti/0.36.3/da_0.36.0_00.bin",
-    "dim": 2344812,
-    "sha": "125720c8e16dc0446a3ff7bbc635141538423d2ea96c87d08c52efef3e01f4ad"
+    "url": "https://raw.githubusercontent.com/M0RAL/ombra-del-re-download/main/pacchetti/0.36.4/da_0.36.0_00.bin",
+    "dim": 2372255,
+    "sha": "76bd19887d556494c15f23dce6d2dc7211c838595f4b00e2d1d5c27182b93ca9"
    }
   ],
   "0.36.1": [
    {
-    "url": "https://raw.githubusercontent.com/M0RAL/ombra-del-re-download/main/pacchetti/0.36.3/da_0.36.1_00.bin",
-    "dim": 2330747,
-    "sha": "729042c8d4f564bd47a03d4e523efd41f56992f812d85fec2cd3cea9e1a81958"
+    "url": "https://raw.githubusercontent.com/M0RAL/ombra-del-re-download/main/pacchetti/0.36.4/da_0.36.1_00.bin",
+    "dim": 2372237,
+    "sha": "d038da3674de3f3341a3032106bc255bd403299d98865fe5b54e8465f699bdc9"
    }
   ],
   "0.36.2": [
    {
-    "url": "https://raw.githubusercontent.com/M0RAL/ombra-del-re-download/main/pacchetti/0.36.3/da_0.36.2_00.bin",
-    "dim": 2330747,
-    "sha": "7d2ed7ee986eb98c27249b8db1e61ef85b7b5cf166ea05ccdb7e30e58276b849"
+    "url": "https://raw.githubusercontent.com/M0RAL/ombra-del-re-download/main/pacchetti/0.36.4/da_0.36.2_00.bin",
+    "dim": 2372237,
+    "sha": "aee49f8f07bdf95ed179798b79090295414dd204ea2e1f2b9f3b258724dcd58f"
+   }
+  ],
+  "0.36.3": [
+   {
+    "url": "https://raw.githubusercontent.com/M0RAL/ombra-del-re-download/main/pacchetti/0.36.4/da_0.36.3_00.bin",
+    "dim": 2022679,
+    "sha": "1e96ee075417afbd834c55a68a73752501484bba1a8eaaedf021bfb279889ee8"
    }
   ],
   "intero": [
    {
-    "url": "https://raw.githubusercontent.com/M0RAL/ombra-del-re-download/main/pacchetti/0.36.3/intero_00.bin",
+    "url": "https://raw.githubusercontent.com/M0RAL/ombra-del-re-download/main/pacchetti/0.36.4/intero_00.bin",
     "dim": 40807200,
-    "sha": "c93c7ada7399dc4935d48ddead3c6ad94b54ae6706554a6fde683948be2e3b7b"
+    "sha": "ae49a66dde83d595374e6c4c2c5fb8d1a0fe8d89603292c8fbbe01a2b57a5e9f"
    },
    {
-    "url": "https://raw.githubusercontent.com/M0RAL/ombra-del-re-download/main/pacchetti/0.36.3/intero_01.bin",
-    "dim": 41387586,
-    "sha": "711a4656c38715001d46ae53870f9346da5bd8f30fc651789f6107829d58f4cd"
+    "url": "https://raw.githubusercontent.com/M0RAL/ombra-del-re-download/main/pacchetti/0.36.4/intero_01.bin",
+    "dim": 41398250,
+    "sha": "58b5f31ff3be04e5ef9c5a85b99ab4c14bd4fb6e847d77a35778361b5926ee28"
    },
    {
-    "url": "https://raw.githubusercontent.com/M0RAL/ombra-del-re-download/main/pacchetti/0.36.3/intero_02.bin",
-    "dim": 40777320,
-    "sha": "a2faf5fb662ee21f4f05b796a9a1addc9b2f3fe83c02a1570cd0d669677da76c"
+    "url": "https://raw.githubusercontent.com/M0RAL/ombra-del-re-download/main/pacchetti/0.36.4/intero_02.bin",
+    "dim": 40760096,
+    "sha": "0bd9a2bcc5990b7bb9e04cb61266f607f8ad93f602408f92accfd7ee76195e23"
    },
    {
-    "url": "https://raw.githubusercontent.com/M0RAL/ombra-del-re-download/main/pacchetti/0.36.3/intero_03.bin",
-    "dim": 40721882,
-    "sha": "4316bdb97913d9e953d727887d748067a138b7b3a9685829d589b4c98c424ec0"
+    "url": "https://raw.githubusercontent.com/M0RAL/ombra-del-re-download/main/pacchetti/0.36.4/intero_03.bin",
+    "dim": 40702892,
+    "sha": "731c1de415a5df40afb17dc4d289788caf4d2d20cf13f766e491ca34dd8a2ad3"
    },
    {
-    "url": "https://raw.githubusercontent.com/M0RAL/ombra-del-re-download/main/pacchetti/0.36.3/intero_04.bin",
-    "dim": 40237073,
-    "sha": "17ca177fb3ea7d4c207ae6471b46342f98087d5df1d6ee1802b1b5e62df9997c"
+    "url": "https://raw.githubusercontent.com/M0RAL/ombra-del-re-download/main/pacchetti/0.36.4/intero_04.bin",
+    "dim": 40246880,
+    "sha": "8c692be49f4cfb1f4af6e710927437c1d575c5b3aae3643e343ef2a7a708f161"
    },
    {
-    "url": "https://raw.githubusercontent.com/M0RAL/ombra-del-re-download/main/pacchetti/0.36.3/intero_05.bin",
-    "dim": 41390859,
-    "sha": "03c0626c87c0e374f0ff0e4b294af2245250c86d8a7e7fc78e6ea8e03c3c503b"
+    "url": "https://raw.githubusercontent.com/M0RAL/ombra-del-re-download/main/pacchetti/0.36.4/intero_05.bin",
+    "dim": 41420943,
+    "sha": "f11053439a8e79525329bcfeffbb790fb52cd85ed60455b4e85b8e27528d3291"
    },
    {
-    "url": "https://raw.githubusercontent.com/M0RAL/ombra-del-re-download/main/pacchetti/0.36.3/intero_06.bin",
-    "dim": 41110890,
-    "sha": "6370064202376d21086e7d6cfd2894db71812ca6e1982e641f3c98aa583627ea"
+    "url": "https://raw.githubusercontent.com/M0RAL/ombra-del-re-download/main/pacchetti/0.36.4/intero_06.bin",
+    "dim": 41106557,
+    "sha": "656ad10c9ab9a2d2abeb2c5e9d56a334ce77aa278132e52e4702071bf8c85b1c"
    },
    {
-    "url": "https://raw.githubusercontent.com/M0RAL/ombra-del-re-download/main/pacchetti/0.36.3/intero_07.bin",
-    "dim": 39424650,
-    "sha": "a3752b17319e700cafadc16beb2b6c3ac5946ac6dcf3848192f5db68c5f845ae"
+    "url": "https://raw.githubusercontent.com/M0RAL/ombra-del-re-download/main/pacchetti/0.36.4/intero_07.bin",
+    "dim": 39433577,
+    "sha": "c582fe43e6fa3671d08866c8cbe716efc1adfb1c0bde01b5dd59bd5b10e3824e"
    },
    {
-    "url": "https://raw.githubusercontent.com/M0RAL/ombra-del-re-download/main/pacchetti/0.36.3/intero_08.bin",
-    "dim": 40002307,
-    "sha": "8b0e95d5309ba4f80a87525f3ac8dccacaf2a12eddff7f8266e106f146bc4583"
+    "url": "https://raw.githubusercontent.com/M0RAL/ombra-del-re-download/main/pacchetti/0.36.4/intero_08.bin",
+    "dim": 39981896,
+    "sha": "84b245db32ddbbe44d1f13773f768980ec852ad7af4724dceeede3a9ba19966b"
    },
    {
-    "url": "https://raw.githubusercontent.com/M0RAL/ombra-del-re-download/main/pacchetti/0.36.3/intero_09.bin",
-    "dim": 41358971,
-    "sha": "adf5a06bc6d387e34785197b2d8d4667c647aa8d2536b9c03f3ecc8950c75c5b"
+    "url": "https://raw.githubusercontent.com/M0RAL/ombra-del-re-download/main/pacchetti/0.36.4/intero_09.bin",
+    "dim": 41365146,
+    "sha": "87e2f2215b5e346b01e0bc655a11b6a09bcc19eb934c3a1a334592a529fe8160"
    },
    {
-    "url": "https://raw.githubusercontent.com/M0RAL/ombra-del-re-download/main/pacchetti/0.36.3/intero_10.bin",
-    "dim": 8306046,
-    "sha": "11270965aa670f7c0708484c36ec803fd134dcb01d1c4c026f12a3c8be8d6622"
+    "url": "https://raw.githubusercontent.com/M0RAL/ombra-del-re-download/main/pacchetti/0.36.4/intero_10.bin",
+    "dim": 8311260,
+    "sha": "c092cfbc6c60d99451419dbcb6b7b306a78818fda97306c1fcc08d012af3d21c"
    }
   ]
  },
